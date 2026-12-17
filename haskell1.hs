@@ -1,0 +1,12 @@
+main = do
+    print(exp 2)
+    print(abs(-10))
+    print(log(2))
+    print(sin(23))
+    print(pi)
+    print(cos pi/2)
+    print(cos (pi/2))
+    print(cos $ pi/2)
+    print(logBase 10 100)
+    print(atan2 1 0)
+    print(5 * (-1))
